@@ -1,4 +1,5 @@
 # OfferBridge — A2A Real Estate Negotiation
+<img src="docs/images/offerbridge-negotiation.jpeg" alt="OfferBridge negotiation page" width="800">
 
 Two AI agents negotiate the price of a house over the **A2A (Agent2Agent) protocol**:
 
