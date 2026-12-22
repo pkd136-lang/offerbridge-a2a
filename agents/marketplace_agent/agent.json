@@ -1,0 +1,21 @@
+{
+  "name": "marketplace_agent",
+  "description": "OfferBridge marketplace: the website's orchestrator. Relays the buyer's offers to the listing agent over A2A, enforces the round limit, and earns a 1% commission (paid by the seller) on closed deals.",
+  "url": "http://localhost:8000/a2a/marketplace_agent",
+  "version": "1.0.0",
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": false
+  },
+  "defaultInputModes": ["application/json", "text/plain"],
+  "defaultOutputModes": ["application/json", "text/plain"],
+  "skills": [
+    {
+      "id": "facilitate_negotiation",
+      "name": "Facilitate a home-price negotiation",
+      "description": "Send {\"action\": \"offer\", \"property_id\": ..., \"offer\": <dollars>, \"message\": ...} or {\"action\": \"walk_away\"} as a DataPart (or JSON text). Replies with the listing agent's answer (ACCEPT, COUNTER or REJECT), the negotiation status, and the commission on a closed deal. One A2A contextId is one negotiation, up to 5 offers.",
+      "tags": ["real_estate", "marketplace", "orchestrator", "negotiation", "a2a"],
+      "examples": ["{\"action\": \"offer\", \"property_id\": \"plainsboro-7406-tamarron-dr\", \"offer\": 345000}"]
+    }
+  ]
+}

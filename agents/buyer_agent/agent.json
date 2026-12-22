@@ -1,0 +1,33 @@
+{
+  "name": "buyer_agent",
+  "description": "Real estate buyer agent. Uses MCP pricing tools (live comparable sales) to value a listed home and make offers within the client's budget.",
+  "url": "http://localhost:8000/a2a/buyer_agent",
+  "version": "1.0.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "property_valuation",
+      "name": "Property Valuation & Offer Negotiation",
+      "description": "Evaluates property value using MCP pricing tools and makes purchase offers",
+      "tags": [
+        "real_estate",
+        "buyer",
+        "negotiation",
+        "mcp"
+      ],
+      "examples": [
+        "What is 42 Edgemere Ave, Plainsboro NJ worth?",
+        "Make an offer on this property"
+      ]
+    }
+  ]
+}
